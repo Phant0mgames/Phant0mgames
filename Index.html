@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phantom_Games | Jogos Mobile & Termux</title>
+    <style>
+        :root {
+            --bg-color: #0d0f17;
+            --card-bg: #161b29;
+            --primary: #7c3aed;
+            --termux-btn: #10b981;
+            --termux-hover: #059669;
+            --text-main: #f3f4f6;
+            --text-muted: #9ca3af;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        body { background-color: var(--bg-color); color: var(--text-main); line-height: 1.6; padding-bottom: 40px; }
+        header {
+            background: linear-gradient(180deg, #1e1b4b 0%, var(--bg-color) 100%);
+            text-align: center; padding: 40px 20px 30px; border-bottom: 1px solid #262c3d;
+        }
+        header h1 { font-size: 2rem; color: #fff; text-shadow: 0 0 15px rgba(124, 58, 237, 0.7); }
+        header h1 span { color: var(--primary); }
+        header p { color: var(--text-muted); font-size: 0.95rem; margin-top: 8px; }
+        .container { max-width: 600px; margin: 0 auto; padding: 20px 16px; }
+        .section-title { font-size: 1.2rem; margin-bottom: 16px; border-left: 4px solid var(--primary); padding-left: 10px; }
+        .game-card {
+            background-color: var(--card-bg); border: 1px solid #262c3d;
+            border-radius: 12px; padding: 18px; margin-bottom: 18px;
+        }
+        .game-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+        .game-title { font-size: 1.2rem; font-weight: bold; }
+        .badge { background-color: #262c3d; color: #c4b5fd; font-size: 0.75rem; padding: 3px 8px; border-radius: 6px; font-weight: bold; }
+        .game-desc { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 14px; }
+        .btn {
+            display: block; text-align: center; text-decoration: none; color: #fff;
+            font-weight: bold; padding: 12px; border-radius: 8px; font-size: 0.95rem;
+            background-color: var(--termux-btn);
+        }
+        .tutorial-box {
+            background-color: #111520; border: 1px dashed #374151;
+            border-radius: 10px; padding: 16px; margin-top: 30px; font-size: 0.85rem;
+        }
+        .tutorial-box h3 { color: var(--termux-btn); margin-bottom: 8px; font-size: 1rem; }
+        code {
+            display: block; background-color: #000; color: #10b981;
+            padding: 10px; border-radius: 6px; margin-top: 8px; font-family: monospace; overflow-x: auto;
+        }
+        footer { text-align: center; color: var(--text-muted); font-size: 0.8rem; margin-top: 40px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Phantom<span>_</span>Games</h1>
+        <p>Jogue jogos de graça feitos no Termux — simples, mas viciantes.</p>
+    </header>
+
+    <div class="container">
+        <h2 class="section-title">Catálogo de Jogos (5)</h2>
+
+        <div class="game-card">
+            <div class="game-header">
+                <span class="game-title">Colete as gemas</span>
+                <span class="badge">Python / Termux</span>
+            </div>
+            <p class="game-desc">Explore e colete o máximo de gemas que conseguir.</p>
+            <a href="Colete%20as%20gemas" download="Colete_as_gemas.py" class="btn">💻 Baixar Jogo</a>
+        </div>
+
+        <div class="game-card">
+            <div class="game-header">
+                <span class="game-title">Jogo clicker</span>
+                <span class="badge">Python / Termux</span>
+            </div>
+            <p class="game-desc">Acumule pontos e evolua seus ganhos sem parar.</p>
+            <a href="Jogo%20clicker" download="Jogo_clicker.py" class="btn">💻 Baixar Jogo</a>
+        </div>
+
+        <div class="game-card">
+            <div class="game-header">
+                <span class="game-title">Jogo da velha (2 jogadores)</span>
+                <span class="badge">Python / Termux</span>
+            </div>
+            <p class="game-desc">Chame um amigo para disputar no clássico tabuleiro.</p>
+            <a href="Jogo%20da%20velha(2%20jogadores)" download="Jogo_da_velha.py" class="btn">💻 Baixar Jogo</a>
+        </div>
+
+        <div class="game-card">
+            <div class="game-header">
+                <span class="game-title">Jogo de cartas</span>
+                <span class="badge">Python / Termux</span>
+            </div>
+            <p class="game-desc">Teste sua sorte e estratégia nas cartas.</p>
+            <a href="Jogo%20de%20cartas" download="Jogo_de_cartas.py" class="btn">💻 Baixar Jogo</a>
+        </div>
+
+        <div class="game-card">
+            <div class="game-header">
+                <span class="game-title">Número secreto</span>
+                <span class="badge">Python / Termux</span>
+            </div>
+            <p class="game-desc">Tente adivinhar o número oculto antes que as chances acabem.</p>
+            <a href="N%C3%BAmero%20secreto" download="Numero_secreto.py" class="btn">💻 Baixar Jogo</a>
+        </div>
+
+        <div class="tutorial-box">
+            <h3>Não tem o Termux?</h3>
+            <p style="margin-bottom: 12px;">Baixe a versão oficial e atualizada pelo F-Droid:</p>
+            <a href="https://f-droid.org" target="_blank" class="btn" style="background-color: #7c3aed; margin-bottom: 16px;">
+                📲 Baixar Termux (F-Droid)
+            </a>
+
+            <h3>Como rodar no Termux:</h3>
+            <p>1. Instale o Python e entre na pasta de downloads:</p>
+            <code>termux-setup-storage && pkg install python -y && cd /sdcard/Download</code>
+            <p style="margin-top: 10px;">2. Inicie o jogo baixado (exemplo):</p>
+            <code>python Colete_as_gemas.py</code>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Phantom_Games • Feito no Termux</p>
+    </footer>
+
+</body>
+</html>
