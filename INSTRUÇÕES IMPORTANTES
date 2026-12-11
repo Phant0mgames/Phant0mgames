@@ -1,0 +1,15 @@
+eae, quem fala é o Lázaro, criador desse jogos
+
+nessa arquivo vai estar escrito oque vcs tem que fazer para conseguir jogar esses jogos 
+
+primeiramente você tem que ter o aplicativo termux instalado
+se vc ja tiver o termux instalado, mas ainda não tem o python instalado, aqui esta o passo a passo:
+
+primeiro instale um arquivo no meu perfil chamado "F-droid" e depois exporte ele para o termux, depois disso voce terá que escrever esse código: "pkg update && pkg upgrade -y"
+e depois colocar: "pkg install python" e pronto, agora o seu termus ja esta com a linha de código python baixada 
+
+agora para vocês conseguirem jogar os meus jogos voces têm que primeiro exportar cada jogo para o termux e apertar em "open directory" depois de exportar cada um 
+
+e pra fazer eles funcionarem é só colocar o nome do jogo mais "python" antes
+exemplo:
+python jogo.py
